@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://rnfma26-maker.github.io/rnfmahair-settlemement/grimhairroom/sitemap.xml
